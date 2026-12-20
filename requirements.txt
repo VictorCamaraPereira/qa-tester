@@ -1,0 +1,3 @@
+# Só o SDK oficial da Vercel (Blob privado = persistência serverless).
+# Rodando local, zero dependência: python run.py
+vercel>=0.13.7,<0.14

@@ -1,0 +1,1 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","framework":null,"functions":{"api/index.py":{"includeFiles":"{front/**,qa_tester/**}","excludeFiles":"{testes/**,**/__pycache__/**,dados/**,SPEC.md}","maxDuration":60}},"regions":["gru1"],"rewrites":[{"source":"/(.*)","destination":"/api/index.py"}]}
